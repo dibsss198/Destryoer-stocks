@@ -1,0 +1,7 @@
+.PHONY: run ml
+
+run:
+	love .
+
+ml:
+	cd ml && python predictor.py
